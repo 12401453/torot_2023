@@ -1,0 +1,125 @@
+Epoch no. 10
+    Training loss: 0.06658714264631271
+    Validation loss: 0.09413491189479828
+Saving model at epoch no. 10 because its validation loss was lower than the previous best validation-loss of 99999.9
+Epoch no. 11
+    Training loss: 0.06073278188705444
+    Validation loss: 0.09395364671945572
+Saving model at epoch no. 11 because its validation loss was lower than the previous best validation-loss of 0.09413491189479828
+Epoch no. 12
+    Training loss: 0.055717434734106064
+    Validation loss: 0.09090376645326614
+Saving model at epoch no. 12 because its validation loss was lower than the previous best validation-loss of 0.09395364671945572
+Epoch no. 13
+    Training loss: 0.05202469229698181
+    Validation loss: 0.09381545335054398
+Epoch no. 14
+    Training loss: 0.048841554671525955
+    Validation loss: 0.09168679267168045
+Epoch no. 15
+    Training loss: 0.0456329770386219
+    Validation loss: 0.09102247655391693
+Epoch no. 16
+    Training loss: 0.04300998896360397
+    Validation loss: 0.0911685973405838
+Epoch no. 17
+    Training loss: 0.04071437567472458
+    Validation loss: 0.09078623354434967
+Saving model at epoch no. 17 because its validation loss was lower than the previous best validation-loss of 0.09090376645326614
+Epoch no. 18
+    Training loss: 0.03834990784525871
+    Validation loss: 0.09125972539186478
+Epoch no. 19
+    Training loss: 0.036203816533088684
+    Validation loss: 0.08940780907869339
+Saving model at epoch no. 19 because its validation loss was lower than the previous best validation-loss of 0.09078623354434967
+Epoch no. 20
+    Training loss: 0.0346597284078598
+    Validation loss: 0.08944696933031082
+Epoch no. 21
+    Training loss: 0.03293425589799881
+    Validation loss: 0.09162379056215286
+Epoch no. 22
+    Training loss: 0.03150719776749611
+    Validation loss: 0.09460366517305374
+Epoch no. 23
+    Training loss: 0.03028704784810543
+    Validation loss: 0.09314855933189392
+Epoch no. 24
+    Training loss: 0.02894458919763565
+    Validation loss: 0.09333595633506775
+Epoch no. 25
+    Training loss: 0.027655087411403656
+    Validation loss: 0.0936061441898346
+Epoch no. 26
+    Training loss: 0.026652971282601357
+    Validation loss: 0.09229078143835068
+Epoch no. 27
+    Training loss: 0.025648944079875946
+    Validation loss: 0.09446398168802261
+Epoch no. 28
+    Training loss: 0.024805160239338875
+    Validation loss: 0.09269562363624573
+Epoch no. 29
+    Training loss: 0.023949315771460533
+    Validation loss: 0.09433147311210632
+Epoch no. 30
+    Training loss: 0.02306947484612465
+    Validation loss: 0.09761164337396622
+Epoch no. 31
+    Training loss: 0.02246771939098835
+    Validation loss: 0.09530790150165558
+Epoch no. 32
+    Training loss: 0.021666087210178375
+    Validation loss: 0.09893427789211273
+Epoch no. 33
+    Training loss: 0.02101670391857624
+    Validation loss: 0.0970473513007164
+Epoch no. 34
+    Training loss: 0.020385893061757088
+    Validation loss: 0.09627624601125717
+Epoch no. 35
+    Training loss: 0.019834470003843307
+    Validation loss: 0.10067238658666611
+Epoch no. 36
+    Training loss: 0.019330928102135658
+    Validation loss: 0.10000015795230865
+Epoch no. 37
+    Training loss: 0.018588704988360405
+    Validation loss: 0.09991504997015
+Epoch no. 38
+    Training loss: 0.01808176189661026
+    Validation loss: 0.1009683832526207
+Epoch no. 39
+    Training loss: 0.017649369314312935
+    Validation loss: 0.10027668625116348
+Epoch no. 40
+    Training loss: 0.01723986305296421
+    Validation loss: 0.10345979034900665
+Epoch no. 41
+    Training loss: 0.016839245334267616
+    Validation loss: 0.10394249856472015
+Epoch no. 42
+    Training loss: 0.016147948801517487
+    Validation loss: 0.10379122197628021
+Epoch no. 43
+    Training loss: 0.01577051915228367
+    Validation loss: 0.10514786094427109
+Epoch no. 44
+    Training loss: 0.015488237142562866
+    Validation loss: 0.10359147191047668
+Epoch no. 45
+    Training loss: 0.015141156502068043
+    Validation loss: 0.10741999745368958
+Epoch no. 46
+    Training loss: 0.014672501012682915
+    Validation loss: 0.1109689325094223
+Epoch no. 47
+    Training loss: 0.014294094406068325
+    Validation loss: 0.10877147316932678
+Epoch no. 48
+    Training loss: 0.014017459936439991
+    Validation loss: 0.10696745663881302
+Epoch no. 49
+    Training loss: 0.01373495813459158
+    Validation loss: 0.10744310915470123
