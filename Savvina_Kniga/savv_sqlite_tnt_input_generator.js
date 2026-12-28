@@ -343,10 +343,11 @@ const separateWords = (line, bible_index_arr) => {
         const presentation_after = restoreKOC(word_arr[2]);
         const cleaned_actual_word = deepCleanChuWord(actual_word);
 
-        
-        csv_text += actual_word/*.replaceAll("\uF002", "$").replaceAll("\uF102", "@")*/ + "|||" + cleaned_actual_word + "||" + sentence_no + "|" + presentation_before + "|" + presentation_after + "|11|" + subtitle_id + "|1|" + citation_part + "|" + book + "|" + chapter + "|" + verse + "|" + variant + "\n";
+        if(actual_word != "" && cleaned_actual_word != ""){
+            csv_text += actual_word/*.replaceAll("\uF002", "$").replaceAll("\uF102", "@")*/ + "|||" + cleaned_actual_word + "||" + sentence_no + "|" + presentation_before + "|" + presentation_after + "|11|" + subtitle_id + "|1|" + citation_part + "|" + book + "|" + chapter + "|" + verse + "|" + variant + "\n";
 
-        tnt_input_text += cleaned_actual_word + "\n";
+            tnt_input_text += cleaned_actual_word + "\n";
+        }
     }
     chapter_prev = chapter;
     sentence_no++;

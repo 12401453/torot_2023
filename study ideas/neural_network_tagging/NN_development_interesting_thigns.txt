@@ -1,0 +1,5 @@
+This bit of Methodii episcopi revelatione de regibus et novissimis diebus that I trained a version of my tagger on had вѣтрь tagged as fem. nom. sg. when it was right at the end of one token-window, but correctly as masc. gen. pl. when it was in the middle of the next window, probably because of the missing небесньі(х) that is extra gen. info.
+
+за силоу ихь · и боудоуть живоуще вь Ѥгубьтѣ и Сирии · и седмерицею вь печали паче · плѣньньікь
+
+напльнить се землѣ ѡбѣтованаꙗ ѿ четьірехь вѣтрь небесньі(х) · и боудеть проугь множьство · и сьбероуть се ѿ вѣтрь · и боудеть на неи гладь и смрьть ·

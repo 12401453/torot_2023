@@ -97,6 +97,9 @@ const nn_OCS_OESl_deepClean_map = new Array(
     ["/" , ""],
     ["\\", ""],
     ["\"" , ""],
+    ['̏', ""],
+    ['̾', ""],
+    ['͛', ""],
 
 
     ["∞", ""],
@@ -179,6 +182,16 @@ const nn_OCS_OESl_deepClean_map = new Array(
     ["∋", ""], //used once in msru ostromirs gospel, doesn't seem to be any e-letter
     ["∈", ""], //used in Troickij Sbornik similar to the mirrored version above
     ["̂" , ""],
+
+    ["", ""], //this is some crap from VMC that looks like a я when I paste it into KWrite but otherwise seems to be PUA
+    ["҃", ""], //VMC
+    ["҃", ""], //VMC
+    ["҃", ""], //VMC
+    ["︡", ""], //VMC
+    ["︡", ""], //VMC
+    ["᷆", ""], //VMC
+    ["⸌", ""], //VMC
+
     ["ı", "ꙇ"], //some weird <i> in I think msru psal_dmitrija
     ["Ꙋ" , "оу"],
     ["ОУ" , "оу"],
