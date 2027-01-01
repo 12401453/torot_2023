@@ -1,0 +1,3 @@
+Look at Matt. 14 on Savvina Kniga and it looks like the massively overfitted 50 epochs one can be better than the 19 epochs lowest val-loss; probably for gospels and texts very very close to the training data overfitting by a bit (not quite 50 though) is beneficial, whereas weird OESl. texts would probably be disadvantaged
+
+Matthew 2 Savvina Kniga къде е҅стъ рождьі сⱑ ц҃ръ и҅юдеіскъ · видѣхомъ бо has correctly tagged рождьі despite that form never occuring at all in the training data except (possibly incorrectly) as родїи in Vita Constantini
